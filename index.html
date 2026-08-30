@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Groom Reminder — Rebooking & No-Show Alerts</title>
+  <meta name="description" content="Lightweight rebooking & no-show alerts for solo groomers, pet sitters & dog walkers. Connect your Google Calendar and never lose a regular again." />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color:#1f2933; background:#f8fafc; line-height:1.6; }
+    .wrap { max-width: 760px; margin:0 auto; padding: 0 20px; }
+    header { background: linear-gradient(135deg,#23C6A8,#0E8C9E); color:#fff; padding: 60px 0 50px; text-align:center; }
+    header img { width: 88px; height:88px; margin-bottom: 16px; }
+    header h1 { font-size: 34px; margin:0 0 10px; }
+    header p { font-size: 18px; max-width: 560px; margin: 0 auto; opacity: .95; }
+    .btn { display:inline-block; background:#fff; color:#0E8C9E; padding: 14px 28px; border-radius: 999px; font-weight:700; text-decoration:none; margin-top:22px; font-size: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.15); }
+    .btn:hover { transform: translateY(-1px); }
+    section { padding: 44px 0; }
+    h2 { font-size: 26px; margin:0 0 20px; text-align:center; }
+    .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap:16px; }
+    .card { background:#fff; border:1px solid #e5e7eb; border-radius:14px; padding:22px; text-align:center; }
+    .card .emoji { font-size:30px; }
+    .card h3 { font-size:17px; margin:10px 0 6px; }
+    .card p { font-size:14px; color:#4b5563; margin:0; }
+    .steps { counter-reset: s; list-style:none; padding:0; margin:0 auto; max-width:560px; }
+    .steps li { counter-increment: s; background:#fff; border:1px solid #e5e7eb; border-radius:12px; padding:16px 18px; margin-bottom:12px; display:flex; gap:14px; align-items:center; }
+    .steps li::before { content: counter(s); background:#23C6A8; color:#fff; width:28px; height:28px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; flex:0 0 28px; }
+    .pricing { text-align:center; }
+    .price-box { background:#fff; border:1px solid #e5e7eb; border-radius:14px; padding:28px; max-width:420px; margin:0 auto; }
+    .price { font-size:40px; font-weight:800; color:#0E8C9E; }
+    .price span { font-size:16px; color:#6b7280; font-weight:400; }
+    .price-box ul { text-align:left; padding-left:18px; color:#4b5563; font-size:15px; margin:18px 0 0; }
+    .cta2 { background:#2563eb; color:#fff; }
+    footer { text-align:center; color:#9ca3af; font-size:13px; padding: 36px 0; border-top:1px solid #e5e7eb; }
+    footer a { color:#6b7280; }
+    @media (max-width:640px){ .cards { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icon128.png" alt="Groom Reminder" />
+    <h1>Groom Reminder</h1>
+    <p>Stop losing regulars to missed rebookings &amp; no-shows. Connect your Google Calendar and we'll remind you when a client is due — or when they might be gone.</p>
+    <a class="btn" href="https://chromewebstore.google.com/detail/PLACEHOLDER_EXTENSION_URL" target="_blank">Install the Chrome extension</a>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <h2>Built for solo groomers, pet sitters &amp; dog walkers</h2>
+      <div class="cards">
+        <div class="card"><div class="emoji">📅</div><h3>Auto rebooking</h3><p>Reads your Google Calendar and tracks each client's service cycle.</p></div>
+        <div class="card"><div class="emoji">🔔</div><h3>No-show alerts</h3><p>Flags clients who were due and never came back — so you follow up first.</p></div>
+        <div class="card"><div class="emoji">💸</div><h3>Stop losing money</h3><p>Missed rebookings quietly eat margins. Catch them before they drift away.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#fff">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li>Connect your Google Calendar (read-only, 2 clicks).</li>
+        <li>The extension detects each service and its recommended cycle.</li>
+        <li>Get nudges for "due soon", "rebook now", and "likely no-show".</li>
+        <li>Upgrade to Pro for unlimited clients &amp; custom cycles.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap pricing">
+      <h2>Simple, fair pricing</h2>
+      <div class="price-box">
+        <div class="price">$0 <span>to start</span></div>
+        <ul>
+          <li>Up to 3 tracked clients</li>
+          <li>Automatic rebooking &amp; no-show detection</li>
+          <li>Core reminder alerts</li>
+        </ul>
+        <a class="btn cta2" href="#upgrade">Upgrade to Pro</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="upgrade" style="background:#fff">
+    <div class="wrap pricing">
+      <h2>Upgrade to Pro</h2>
+      <div class="price-box">
+        <div class="price">$9<span>/mo</span></div>
+        <ul>
+          <li>Unlimited clients &amp; custom service cycles</li>
+          <li>All reminders plus priority support</li>
+          <li>Cancel anytime</li>
+        </ul>
+        <a class="btn cta2" href="PLACEHOLDER_CREEM_CHECKOUT_URL" target="_blank">Subscribe via Creem</a>
+      </div>
+      <p style="font-size:13px;color:#6b7280;margin-top:14px">After subscribing, enter your license key in the extension to unlock Pro.</p>
+    </div>
+  </section>
+
+  <footer>
+    Groom Reminder · <a href="privacy.html">Privacy Policy</a> · <a href="https://github.com/PLACEHOLDER_GITHUB_USER/groom-site" target="_blank">Source</a>
+  </footer>
+</body>
+</html>
